@@ -1,0 +1,27 @@
+{
+  "id": "wizarding-dice",
+  "title": "Wizarding Dice · The Houses and the Horcrux",
+  "description": "Five illustrated seven-piece dice sets with individual heraldic reliefs and natural-20 animations.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "6.4.6"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "wizarding.js"
+  ],
+  "url": "https://github.com/enigma998/waffledice/tree/main/docs/wizarding-dice",
+  "manifest": "https://raw.githubusercontent.com/enigma998/waffledice/main/install/wizarding-dice/module.json",
+  "download": "https://raw.githubusercontent.com/enigma998/waffledice/main/downloads/wizarding-dice/v1.0.0/Wizarding-Dice.zip"
+}
